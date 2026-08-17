@@ -1,8 +1,7 @@
 module kernel-guardian
 
-go 1.21
+go 1.25.0
 
-require (
-	github.com/cilium/ebpf v0.12.3
-	golang.org/x/sys v0.15.0
-)
+require github.com/cilium/ebpf v0.22.0
+
+require golang.org/x/sys v0.43.0 // indirect
